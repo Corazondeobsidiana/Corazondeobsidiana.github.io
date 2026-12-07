@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.corazondeobsidiana.tonalli",
+      "sha256_cert_fingerprints": [
+        "5F:7D:53:57:4E:E0:43:F6:EC:24:51:93:9C:A9:3D:97:26:5B:EA:AA:89:02:07:3E:E4:92:49:F8:92:27:A6:9B"
+      ]
+    }
+  }
+]
