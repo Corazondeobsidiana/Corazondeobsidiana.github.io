@@ -1,12 +1,11 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.corazondeobsidiana.tonalli",
-      "sha256_cert_fingerprints": [
-        "5F:7D:53:57:4E:E0:43:F6:EC:24:51:93:9C:A9:3D:97:26:5B:EA:AA:89:02:07:3E:E4:92:49:F8:92:27:A6:9B"
-      ]
-    }
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.corazondeobsidiana.tonalli",
+    "sha256_cert_fingerprints": [
+      "11:03:5E:0C:5C:4B:A0:88:8C:08:57:53:3D:4D:0D:C4:80:FA:40:2E:17:C5:DF:4F:33:D1:81:96:86:A2:22:9E",
+      "5F:7D:53:57:4E:E0:43:F6:EC:24:51:93:9C:A9:3D:97:26:5B:EA:AA:89:02:07:3E:E4:92:49:F8:92:27:A6:9B"
+    ]
   }
-]
+}]
