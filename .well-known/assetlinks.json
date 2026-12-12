@@ -4,6 +4,8 @@
     "namespace": "android_app",
     "package_name": "com.corazondeobsidiana.tonalli",
     "sha256_cert_fingerprints": [
+      "07:2F:B3:C5:74:80:62:FF:96:ED:89:FA:3B:58:02:BC:D2:6A:A6:CE:08:DE:1E:9E:FC:11:F2:E9:04:22:18:60",
+      "00:AC:A1:DF:9D:B9:23:83:1A:74:89:1C:84:BC:28:68:4A:BA:30:9B:CB:1F:E0:11:18:9B:F9:C3:89:42:31:1F",
       "11:03:5E:0C:5C:4B:A0:88:8C:08:57:53:3D:4D:0D:C4:80:FA:40:2E:17:C5:DF:4F:33:D1:81:96:86:A2:22:9E",
       "5F:7D:53:57:4E:E0:43:F6:EC:24:51:93:9C:A9:3D:97:26:5B:EA:AA:89:02:07:3E:E4:92:49:F8:92:27:A6:9B"
     ]
